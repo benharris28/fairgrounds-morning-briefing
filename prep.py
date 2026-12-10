@@ -67,6 +67,7 @@ CHANNEL_MAP_PROD = {
     "capilano":       {"channel_id": "C09SYG49DCM", "channel_name": "fg-capilano",       "label": "Capilano"},
     "cataraqui":      {"channel_id": "C0A1CAWUVBM", "channel_name": "fg-kingston",       "label": "Kingston"},
     "cloverdale":     {"channel_id": "C0AR9CFL5EH", "channel_name": "fg-cloverdale",     "label": "Cloverdale"},
+    "edmonton":       {"channel_id": "C0BFPRQ9P5L", "channel_name": "fg-edmonton",       "label": "Edmonton"},
     "leaside":        {"channel_id": "C0A86QCK5EZ", "channel_name": "fg-leaside",        "label": "Leaside"},
     "red deer":       {"channel_id": "C09T20ANYH0", "channel_name": "fg-red-deer",       "label": "Red Deer"},
     "rosehill":       {"channel_id": "C0ARA9876R4", "channel_name": "fg-rosehill",       "label": "Rosehill"},
@@ -92,6 +93,7 @@ HEATMAP_ROWS = [
     ("Stackt",                  ("stackt", "main")),
     ("Assembly Park",           ("assembly park", "main")),
     ("Bells Corners",           ("bells corners", "main")),
+    ("Edmonton",                ("edmonton", "main")),
 ]
 
 HANGUL_FILLER = "\u3164"  # invisible line for Slack vertical spacing
