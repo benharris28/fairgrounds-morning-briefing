@@ -98,7 +98,7 @@ Mode is the first argument: `python3 prep.py test` (B28 test channels) or `pytho
 
 **Test mode (B28 workspace):** fg-kingston, fg-cloverdale, fg-leaside, fg-whitby.
 
-**Prod mode (Fairgrounds workspace):** all 12 active sites. Both maps live in `prep.py` under `CHANNEL_MAP_TEST` / `CHANNEL_MAP_PROD`.
+**Prod mode (Fairgrounds workspace):** all 13 active sites. Both maps live in `prep.py` under `CHANNEL_MAP_TEST` / `CHANNEL_MAP_PROD`.
 
 ## Output files (written to `/tmp/`)
 
