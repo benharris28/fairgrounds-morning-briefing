@@ -92,6 +92,7 @@ HEATMAP_ROWS = [
     ("Stackt",                  ("stackt", "main")),
     ("Assembly Park",           ("assembly park", "main")),
     ("Bells Corners",           ("bells corners", "main")),
+    ("Edmonton",                ("edmonton", "main")),
 ]
 
 HANGUL_FILLER = "\u3164"  # invisible line for Slack vertical spacing
